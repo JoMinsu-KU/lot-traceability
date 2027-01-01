@@ -1,0 +1,46 @@
+{
+  "condition": "pause",
+  "kit": "106.5.0+release.162521.d02c707b.gl",
+  "elapsed_s": 41.205,
+  "source_sha256": {
+    "cup_process.py": "e10a3d8d097ea0ebca860a19a6831196bbb2819439e552aa77b32f6950f184f7",
+    "production.py": "318ba3c75d72328f175f647754d7f77db009ab6d476545eeea50a0dfa81d3da3",
+    "conveyor_contact.py": "80de79d507a94a85300b8f49879c858189e5161a579e86dd16fcdfa6fa589466",
+    "carrier_loop.py": "39d75948b54fb3307847f4cf0f4eccb2257363f9437ace509da134a2b7bcd78c",
+    "material_flow.py": "fa37c7bcbcfd683934a16bda3c182881d4481174a6607e1cd39667de29aab522"
+  },
+  "cap_rad_s": 1.08,
+  "pause_each_third_s": 90,
+  "hold_s": 120,
+  "seed": 40715,
+  "prims": 8643,
+  "profiles": {
+    "hits": 20032,
+    "misses": 5,
+    "maxsize": 96,
+    "currsize": 5
+  },
+  "permits": 2295,
+  "orders": 16,
+  "cups": 23,
+  "withdrawals": 1136,
+  "residue": 14,
+  "selected_before": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    19,
+    20,
+    22
+  ],
+  "sim_end_s": 18763.23271927429
+}

@@ -1,0 +1,25 @@
+{
+  "arch": "AMD64",
+  "clock": {
+    "adjustable": false,
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "resolution": 1e-07
+  },
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "measured": 25,
+  "per_block_repeats": {
+    "build_query": 5,
+    "direct": 5,
+    "indexed": 512
+  },
+  "python": "3.12.7",
+  "random_seed": 711023,
+  "release": "11",
+  "sha256": {
+    "alerts.py": "0dd0a8b57db1b8301f2e624319f4985d91e19e02d8792a91b057b2e48c4152b1",
+    "latency.py": "ebf4273a6fda1a93a5f96efbdbfd4f496bd591b8405414b1805f36396506df0c"
+  },
+  "system": "Windows",
+  "warmup": 3
+}

@@ -9,9 +9,9 @@ parser.add_argument('directory',type=Path)
 output = parser.parse_args().directory
 manifest = Path(__file__).with_name('article.sha256')
 expected = {line.split()[1]:line.split()[0] for line in manifest.read_text().splitlines()}
-names = ({f'Table{i}.csv' for i in range(1,6)} |
+names = ({f'Table{i}.csv' for i in range(1,7)} |
          {f'TableS{i}.csv' for i in range(1,10)} |
-         {f'Fig{i}.pdf' for i in range(1,6)})
+         {f'Fig{i}.pdf' for i in range(1,7)})
 if set(expected) != names:
     raise SystemExit('Invalid output manifest')
 failed=[]
@@ -31,4 +31,4 @@ if failed:
     if any(n.endswith('.pdf') for n in failed):
         print('For exact PDF comparison use the documented pip environment and FreeType build.')
     sys.exit(1)
-print('PASS. All 14 numerical tables and five figure PDFs match.')
+print('PASS. All 15 numerical tables and six figure PDFs match.')

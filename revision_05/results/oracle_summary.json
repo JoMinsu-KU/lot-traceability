@@ -1,0 +1,29 @@
+{
+  "runs": 4,
+  "patterns_per_run": 19,
+  "cases": 76,
+  "primary_patterns_per_run": 18,
+  "unique_order_designs": 1,
+  "cells": 29716,
+  "shipped_cells": 27968,
+  "inventory_cells": 1748,
+  "endpoints": 59432,
+  "pair_decisions": 27968,
+  "dropped_cut_failures_of_P": 60,
+  "mismatches": 0,
+  "missed": 0,
+  "source_sha256": {
+    "nominal/cups.csv": "87d8f68e0cfdb13c6e17c53680cfcd741780e2b828100661a7dad3cf2188d150",
+    "nominal/picks.csv": "3cfc5fc049714e04f9c9a39eea99bb94acb3ade7ddf027014563aa500022f30d",
+    "nominal/exposures.csv": "629f4cba6d7bccd547ab1a7ed9be80dfb22042ce87a2c30e7974de18fe2283b2",
+    "slow/cups.csv": "79e881f01be132596017adea4ad8b3733d8e0d241971ca1854b96b05c8b3318a",
+    "slow/picks.csv": "054f4ba71e03acf44688cc72e6629a95b38bd4e255557badab989d6e8ba2e860",
+    "slow/exposures.csv": "629f4cba6d7bccd547ab1a7ed9be80dfb22042ce87a2c30e7974de18fe2283b2",
+    "pause/cups.csv": "0755909409b1a363f567b843fd2abf5da2139fd265d26b2dc00376050ec8dfac",
+    "pause/picks.csv": "914716bab864285a9461f5197803ac315319489806bca6138e9dfc80e6c4cf00",
+    "pause/exposures.csv": "629f4cba6d7bccd547ab1a7ed9be80dfb22042ce87a2c30e7974de18fe2283b2",
+    "both/cups.csv": "bc4b926ba84d85c3a565b0370f0d630cd7318539994a9ba64f246c544d00ed2b",
+    "both/picks.csv": "3ae2a313847125c6ea9d709cc003020ec168797633baafd977f1a599d90341e4",
+    "both/exposures.csv": "629f4cba6d7bccd547ab1a7ed9be80dfb22042ce87a2c30e7974de18fe2283b2"
+  }
+}

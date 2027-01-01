@@ -1,0 +1,50 @@
+{
+  "nominal": {
+    "inputs": {
+      "cups.csv": "87d8f68e0cfdb13c6e17c53680cfcd741780e2b828100661a7dad3cf2188d150",
+      "picks.csv": "3cfc5fc049714e04f9c9a39eea99bb94acb3ade7ddf027014563aa500022f30d"
+    },
+    "tested_phases": 1080,
+    "selected_before_lots": "2 3 5 6 8 9 10 12 13 15 16 18 19 20 22",
+    "verified_indispensability": true,
+    "verified_against_untagged_first": true,
+    "omitted_true_pairs": 0,
+    "rank_computations": 1415
+  },
+  "slow": {
+    "inputs": {
+      "cups.csv": "79e881f01be132596017adea4ad8b3733d8e0d241971ca1854b96b05c8b3318a",
+      "picks.csv": "054f4ba71e03acf44688cc72e6629a95b38bd4e255557badab989d6e8ba2e860"
+    },
+    "tested_phases": 1080,
+    "selected_before_lots": "2 3 5 6 8 9 10 12 13 15 16 18 19 20 22",
+    "verified_indispensability": true,
+    "verified_against_untagged_first": true,
+    "omitted_true_pairs": 0,
+    "rank_computations": 1410
+  },
+  "pause": {
+    "inputs": {
+      "cups.csv": "0755909409b1a363f567b843fd2abf5da2139fd265d26b2dc00376050ec8dfac",
+      "picks.csv": "914716bab864285a9461f5197803ac315319489806bca6138e9dfc80e6c4cf00"
+    },
+    "tested_phases": 1080,
+    "selected_before_lots": "2 3 5 6 8 9 10 12 13 15 16 18 19 20 22",
+    "verified_indispensability": true,
+    "verified_against_untagged_first": true,
+    "omitted_true_pairs": 0,
+    "rank_computations": 1382
+  },
+  "both": {
+    "inputs": {
+      "cups.csv": "bc4b926ba84d85c3a565b0370f0d630cd7318539994a9ba64f246c544d00ed2b",
+      "picks.csv": "3ae2a313847125c6ea9d709cc003020ec168797633baafd977f1a599d90341e4"
+    },
+    "tested_phases": 1080,
+    "selected_before_lots": "2 3 5 6 8 9 10 12 13 15 16 18 19 20 22",
+    "verified_indispensability": true,
+    "verified_against_untagged_first": true,
+    "omitted_true_pairs": 0,
+    "rank_computations": 1370
+  }
+}

@@ -50,7 +50,7 @@ def main():
     modes = p.add_mutually_exclusive_group()
     modes.add_argument('--full',action='store_true',help='Repeat all stages from the released inputs and public records.')
     modes.add_argument('--phme',action='store_true',help='Regenerate the PHME analysis and use archived results for the other experiments.')
-    p.add_argument('--output',type=Path,help='New external directory for the five article tables, nine supplementary tables and five figures. Requires --full or --phme.')
+    p.add_argument('--output',type=Path,help='New external directory for the six article tables, nine supplementary tables and six figures. Requires --full or --phme.')
     p.add_argument('--keep-work',type=Path,help='New external directory for local intermediate results. Do not redistribute the working tree.')
     args = p.parse_args()
     online = args.phme or args.full
@@ -121,7 +121,10 @@ def main():
                     shutil.copyfile(f,args.output/f.name)
             for f in out.glob('TableS*.csv'):
                 shutil.copyfile(f,args.output/f.name)
-            print('Wrote five figures, five main tables and nine supplementary tables to',args.output)
+            call('revision_05/reproduce.py','--output',str(args.output.resolve()))
+            print('Wrote six figures, six main tables and nine supplementary tables to',args.output)
+        else:
+            call('revision_05/reproduce.py')
         if args.keep_work:
             details = dict(mode='full' if args.full else 'phme' if args.phme else 'offline',
                            local_phme=phme,compared_csv=checked,python=sys.version)
