@@ -1,0 +1,15 @@
+{
+  "revision_01/batches/panel_cells.csv": "f068204e3b5e9857bcf099ca64a5a805a00e531157e0b8912e143cf59a4993ab",
+  "revision_01/batches/summary.csv": "63c65805a53e1b9eaca411b2513427161e1ce18397f8072fa7776f98ccc2f4e4",
+  "revision_01/field/board_budget.csv": "4e649dc4aa5e11a500488486c2c83686ad992c46255c5d9877b87a1bcd5d1781",
+  "revision_01/field/budget.csv": "442455defdb6a0526aeadd35feeaaae8bf62de1bbea9eeea66301c1381ed5d40",
+  "revision_01/field/per_panel.csv": "a257e359dcdfa62fa3c3a96c8a0afb98394c94acdbe7fdb54b3c6585370ed3f7",
+  "revision_01/field/projection.csv": "58e80453f90dfec7943d6b3184578df5928f54f1223e4acdda188f05be034367",
+  "revision_01/field/testing_costs.csv": "25e5ee7d70d8e5e9d6ecb99dbcbeafc5e4565de0973f85a8973cfe96a002158a",
+  "revision_01/field/training_costs.csv": "36c660925183e82a6997f1517d54943f45efc7523df3722b4268de29862f183f",
+  "revision_02/fields/aoi_board_histograms.csv": "8cb9764f98f9893a2daadd2f097581bb6a72300ef03e0abcf74776a9b7c3ae4e",
+  "revision_02/fields/aoi_bounds.csv": "b68cf5827bb8b99aa96bc39d45e1c4fd9f4922e81b184cf9953dcf00259176a8",
+  "revision_02/fields/aoi_export_digests.csv": "62ed370123408bd3edde0a7628161cd79d11d2e5078550a55d39a1f8eab77c6b",
+  "revision_02/fields/aoi_operator_repair.csv": "5f98dc577ee077503aafad2bc3a8f46195311c5ee77957de9558cd0b749e6d19",
+  "revision_02/fields/aoi_recovery.csv": "905ef4c25abdfee2bd88568743232508fde1a60ab12d302143d20979f0dfcba4"
+}

@@ -47,6 +47,10 @@ def replay(root,full):
     R=root/'revision_02'
     def run(script):
         print('Running',script,flush=True)
+        if script=='revision_01/replay.py':
+            subprocess.run([sys.executable,'-B',str(root/script)],cwd=root,check=True,
+                           env={**os.environ,'PYTHONIOENCODING':'utf-8','PYTHONUTF8':'1'})
+            return
         sub=subprocess.run([sys.executable,'-B',str(root/script)],cwd=root,capture_output=True,
                            env={**os.environ,'PYTHONIOENCODING':'utf-8','PYTHONUTF8':'1'})
         if sub.returncode:
@@ -63,14 +67,14 @@ def replay(root,full):
     for key in ['method/criteria_check.json','audit/flow_check.json','audit/occupancy_check.json']:
         assert load(R/key)==load(BASE/'revision_02'/key),key
     assert sha(R/'demo/stator.html')==sha(BASE/'revision_02/demo/stator.html')
-    check_fields(R/'fields')
     if full:
+        check_fields(R/'fields')
         for group in ['cross','fields']:
             for file in (BASE/'revision_02'/group).glob('*.csv'):
                 assert file.read_bytes()==(R/group/file.name).read_bytes(),file.name
         for key in ['runs/hinge_summary.csv','runs/retention.csv','runs/greedy.csv',
-                    'revision_01/validation/stress.csv','revision_01/field/projection.csv',
-                    'revision_01/batches/summary.csv','revision_01/ocel/masks.csv',
+                    'revision_01/validation/stress.csv',
+                    'revision_01/ocel/masks.csv',
                     'revision_01/ocel/change_results.csv']:
             a,b=root/key,BASE/key
             assert a.read_text(encoding='utf8')==b.read_text(encoding='utf8'),key

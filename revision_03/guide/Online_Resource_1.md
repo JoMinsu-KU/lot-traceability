@@ -4,9 +4,9 @@
 
 Minsu Jo and Namhyun Yoo (joint first authors), Beomseok Kim and Jinhong Yang. Correspondence to Jinhong Yang, Inje University, Gimhae-si, Gyeongsangnam-do, Republic of Korea (jinhong@inje.ac.kr).
 
-*The International Journal of Advanced Manufacturing Technology* · [Data and code v1.1.0](https://github.com/JoMinsu-KU/lot-traceability/releases/tag/v1.1.0)
+*The International Journal of Advanced Manufacturing Technology* · [Data and code v1.2.0](https://github.com/JoMinsu-KU/lot-traceability/releases/tag/v1.2.0)
 
-All paths refer to the archive root. The five numerical tables are in `tables/Table1.csv` through `tables/Table5.csv`. Figure 1 shows the procedure. Figures 2–4 concern the stator case and Fig. 5 compares the two physical records. Files under `revision_01`, `revision_02` and `revision_03` describe successive analyses of the same study. The root README gives the software requirements, input versions, source credits and reuse conditions.
+Use Python 3.12 from the archive root. After installing the packages listed in the README, run `python -B revision_03/reproduce.py --full --output ../article`. This command retrieves the original public records, checks their hashes and creates five figures, five article tables and nine supplementary tables. Choose a new output folder. The offline check excludes the board analysis.
 
 ## S1. Stator assembly and selection of depletion records
 
@@ -80,7 +80,7 @@ The sOCEL 2.0 simulation contains 290 boxes of ten hinges and seven remaining it
 
 ## S4. Board inspection and reporting units
 
-The PHME 2022 solder paste inspection (SPI) files contain 5,985,382 training and 2,586,072 testing rows. Site matching omitted one missing board code. All 1,978 positive alerts matched a site. Automated optical inspection (AOI) comprises 31,617 training and 13,684 testing alerts. The splits share no panels.
+We grouped inspection records from the PHME Data Challenge (Giordano and Trevisan, 2022, version ff5c954d, CC BY-NC-SA 4.0) by retained identifiers. Table S6 reports our calculations. The solder paste inspection (SPI) files contain 5,985,382 training and 2,586,072 testing rows. We omitted one missing board code. All 1,978 positive alerts matched a site. Automated optical inspection (AOI) comprises 31,617 training and 13,684 testing alerts. The splits share no panels.
 
 | Decision key | SPI possible | AOI possible | AOI required |
 |---|---:|---:|---:|
@@ -93,7 +93,7 @@ The AOI roster records the number of alerts per board and position. The SPI rost
 
 Each aggregate export omits `OperatorLabel`, `RepairLabel`, row order and alternative join keys. Permuting the input left the aggregate tables unchanged. Keeping the repair code linked to the board recovered all 432 boards. The literal code `NA` marked all 43,323 Good calls and none of the 1,978 Bad calls. We evaluated each masking rule separately. Combining exports could reveal additional information. See `revision_02/fields/methods.md`.
 
-In a separate SPI experiment, each of 263 positive panels has eight candidate boards per relevant designator. Selecting a panel exports all its board fields together. One quarter of the positive rows in each split, rounded down, gives budgets of 339 training and 155 testing board fields. The optimum leaves 587 + 245 = 832 possible boards for positive rows, 296 + 138 = 434 for deduplicated placements and 296 + 136 = 432 for affected-board lists. A bitmap uses eight bits per panel and leaves 532 + 282 = 814 candidates at three ideal bits per available board field. These representations support different inquiries. Costs omit headers, transfer, review and authentication. See `revision_01/field/board_budget.csv` and `budget.csv`.
+In a separate SPI experiment, each of 263 positive panels has eight candidate boards per relevant designator. Selecting a panel exports all its board fields together. One quarter of the positive rows in each split, rounded down, gives budgets of 339 training and 155 testing board fields. The optimum leaves 587 + 245 = 832 possible boards for positive rows, 296 + 138 = 434 for deduplicated placements and 296 + 136 = 432 for affected-board lists. A bitmap uses eight bits per panel and leaves 532 + 282 = 814 candidates at three ideal bits per available board field. These representations support different inquiries. Costs omit headers, transfer, review and authentication. The release omits PHME data and intermediate tables. With `--keep-work ../local-run`, the replay writes both budget tables under `../local-run/revision_01/field/`.
 
 ## S5. Cylinder components and material changes
 

@@ -1,4 +1,0 @@
-split,alerts,positives,row_errors,actual_boards,recovered_boards,board_missed,board_extra
-training,31617,1356,0,296,296,0,0
-testing,13684,622,0,136,136,0,0
-total,45301,1978,0,432,432,0,0

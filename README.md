@@ -2,7 +2,7 @@
 
 Research data and code · **Minsu Jo, Namhyun Yoo, Beomseok Kim and Jinhong Yang**. Minsu Jo and Namhyun Yoo share first authorship. Correspondence to Jinhong Yang, Inje University, Gimhae-si, Republic of Korea (jinhong@inje.ac.kr).
 
-[Download v1.1.0](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.1.0/lot-traceability-v1.1.0.zip) · [Online Resource 1 (PDF)](revision_03/guide/Online_Resource_1.pdf) · [Supplementary analyses](revision_03/guide/Online_Resource_1.md) · [Source credits](#data-sources-and-reuse)
+[Download v1.2.0](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.2.0/lot-traceability-v1.2.0.zip) · [Online Resource 1 (PDF)](revision_03/guide/Online_Resource_1.pdf) · [Supplementary analyses](revision_03/guide/Online_Resource_1.md) · [Source credits](#data-sources-and-reuse)
 
 A supplier opens six cups of 50 sheets to assemble four stator cores of 71 sheets each. Which individual refill observations settle a traceability inquiry? The analysis distinguishes excluding additional destinations (P), establishing every proposed transfer (N) and determining all shipped quantities (Q).
 
@@ -10,28 +10,30 @@ A supplier opens six cups of 50 sheets to assemble four stator cores of 71 sheet
 
 For the simulated run, two records suffice if the alignment is known at selection. A single set specified before alignment is known requires four records to cover the 120 integer offsets. These are alternative views of one run. Identifier loss on two physical lines is evaluated separately. Neither archive records verified tray depletion.
 
-## Reproduce the current article
+## Reproduce the article
 
-Use Python 3.12 with assertions enabled from the directory containing MANIFEST.sha256. Extract the entire release. The following check needs only the standard library. It verifies the supplied files, the stator bounds, additional clock and capacity results, anonymous cylinder histograms and 1,104 policy certificates. The basic check uses the deposited physical summaries.
-
-~~~sh
-python -B revision_03/reproduce.py
-~~~
-
-To produce exactly **five figure PDFs and five table CSVs** from the available summaries, use a new output directory outside the repository. No network is needed after installing the packages.
+Use the v1.2.0 release asset or the matching journal supplement (ESM_1.zip). Extract it to a new folder. From the folder containing MANIFEST.sha256, run the following commands with Python 3.12 and assertions enabled.
 
 ~~~sh
 python -m pip install -r revision_01/requirements.txt
-python -B revision_03/reproduce.py --output ../article
+python -B revision_03/reproduce.py --full --output ../article
 ~~~
 
-To retrieve the pinned PHME and CiP inputs, rerun the manufacturing analyses, generate schedules, solve the transportation and coverage programs and create the tables and figures, run the full option. Use a different new output directory.
+The output directory must be new, outside the extracted release. The command creates **19 files** comprising five figure PDFs, five main table CSVs and nine supplementary table CSVs. It runs the analyses in a temporary directory. To inspect intermediate files, add `--keep-work ../local-run` to the command, with a separate new directory. Keep the intermediate tree local.
 
-~~~sh
-python -B revision_03/reproduce.py --full --output ../article-full
-~~~
+The full run retrieves the PHME and CiP records from the specified public revisions. It checks each PHME archive against the [source manifest](revision_01/protocols/pcb_inputs.json), reconstructs the panel and board summaries, and verifies 13 regenerated CSV files against [SHA-256 digests](revision_03/phme_checksums.json). CSV digests use UTF-8 with LF line endings and no byte-order mark. A mismatch stops the run. The release contains **no PHME raw archives or derived datasets**. The authors' summary statistics appear in Online Resource 1. The Figure 5 file is generated locally.
 
-The full option uses a temporary working copy. It needs network access and approximately 321 MiB for the PCB cache, plus temporary space. The PHME_DATA environment variable can specify a new cache directory. Calculations were checked on Windows with Python 3.12.7. Figure commands use Matplotlib 3.9.2 with DejaVu Sans. The deposited PDFs were rendered with FreeType 2.12.1. Other builds can change text placement. The raw controller files are not distributed. Reproduction of the stator case starts with the released anonymized times and sheet tokens.
+The first run needs network access, about 321 MiB for eight PHME archives and additional temporary space. By default the cache is ~/.cache/pilam_phme2022. To start without cached data, set PHME_DATA to a new external directory before running the command. Existing files are checked again. In case of a failed checksum choose a new cache directory.
+
+| Alternative | Coverage |
+|---|---|
+| `python -B revision_03/reproduce.py --phme --output ../article-pcb` | Regenerate PHME results and all 19 article files using the other deposited results. Requires the same packages and the PHME inputs. |
+| `python -B revision_03/reproduce.py` | Offline integrity and consistency checks using the standard library. Skips the PHME source analysis, online CiP replay and new LP solves. |
+| `python -B revision_02/replay.py --verify-only` | Check the archive manifest only. |
+
+The full replay recomputes schedule comparisons, transportation bounds, joint timing and capacity results, and all 1,104 policy certificates. Alternate valid LP dual witnesses are checked for feasibility and objective value. The [supplementary script](revision_03/supplement.py) computes the nine table bodies from the analysis files and compares them with the guide. The released anonymized stator events are the starting point for the simulation analysis. The original simulator and controller are outside the release.
+
+Calculations were checked on Windows with Python 3.12.7, Matplotlib 3.9.2, DejaVu Sans and FreeType 2.12.1. Other font builds can change text placement. Use the pinned packages for numerical comparisons.
 
 ## Locate a result
 
@@ -42,10 +44,10 @@ The full option uses a temporary working copy. It needs network access and appro
 | Fig. 3 and Table 3 | [Clock alignment](figures/Fig3.pdf), [integer grid](tables/Table3.csv), [continuous offsets](revision_03/evidence/phase_summary.csv), [tied choices](revision_03/evidence/fixed_choices.csv) |
 | Fig. 4 and Table 4 | [Capacity](figures/Fig4.pdf), [order records](tables/Table4.csv), [joint design](revision_03/joint/design.md), [joint results](revision_03/joint/joint_summary.csv) |
 | Table 5 | [Schedule comparison](tables/Table5.csv), [additional schedules](revision_01/validation/stress.csv), [optimality certificates](revision_03/evidence/policy_certificates.csv) |
-| Fig. 5 | [Two physical datasets](figures/Fig5.pdf), [masking protocol](revision_02/fields/methods.md), [both single-query means](revision_03/evidence/cylinder_comparison.csv) |
-| Additional analyses | [Hinges](runs/hinge_summary.csv), [board budgets](revision_01/field/board_budget.csv), [material change windows](revision_01/ocel/change_results.csv), [integer checks](revision_03/evidence/README.md) |
+| Fig. 5 | [Figure generator](revision_03/artwork/figures.py), [masking protocol](revision_02/fields/methods.md), [both single-query means](revision_03/evidence/cylinder_comparison.csv) |
+| Additional analyses | [Hinges](runs/hinge_summary.csv), [board budget calculation](revision_01/code/board_budget.py), [material change windows](revision_01/ocel/change_results.csv), [integer checks](revision_03/evidence/README.md) |
 
-The five current figures are in [figures](figures/) and their generator is [figures.py](revision_03/artwork/figures.py). The monochrome panels use explicit values, line patterns, markers and hatching. Scripts in earlier directories preserve the original analysis sequence. Their old figure numbers do not apply to this version. Table 3 expands the shared 60-second row into six rows. A code such as 2356 means the observations immediately before B02, B03, B05 and B06.
+[Figures 1 to 4](figures/) are included. Rebuild all five with the command above. Their generator is [figures.py](revision_03/artwork/figures.py). The monochrome panels use explicit values, line patterns, markers and hatching. Scripts in earlier directories preserve the original analysis sequence. Their old figure numbers do not apply to this version. Table 3 expands the shared 60-second row into six rows. A code such as 2356 means the observations immediately before B02, B03, B05 and B06.
 
 The [offline viewer](revision_02/demo/stator.html) provides the original separate clock and capacity experiments. Download the archive and open the HTML file locally. For the new joint experiment see [the joint results](revision_03/joint/joint_summary.csv). Both sweeps reuse the same four simulated cores. The 49,920 joint settings include the nonbinding time conditions.
 
@@ -55,10 +57,10 @@ This work was supported in part by the Institute of Information and Communicatio
 
 ## Data sources and reuse
 
-The stator files contain reduced counts and anonymized simulation times. The original line design and controller files remain local. Source identifiers used for scoring are withheld from the observer in the reconstruction. We supply retrieval scripts and aggregate results for the two physical manufacturing datasets.
+The stator files contain reduced counts and anonymized simulation times. The original line design and controller files remain local. Source identifiers used for scoring are withheld from the observer in the reconstruction. We provide retrieval scripts for both physical datasets. The local replay keeps source data outside the extracted archive.
 
 - Heinisch M, Graves N, van der Aalst WMP (2024), [sOCEL 2.0 hinge production, version 1](https://doi.org/10.5281/zenodo.13638681). The original socel2_hinge.zip is supplied unchanged as review/hinge.zip, MD5 fe837d638e0e0788be67f076de1c3b2d. The archive and adapted hinge tables are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Giordano D, Trevisan M (2022), [PHME Data Challenge](https://github.com/PHME-Datachallenge/Data-Challenge-2022/tree/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec), European Conference of the Prognostics and Health Management Society. The PHME material and adaptations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Changes include field projection, masking, counting and combining alerts. The original archives remain at source.
+- Giordano D, Trevisan M (2022), [PHME Data Challenge](https://github.com/PHME-Datachallenge/Data-Challenge-2022/tree/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec), European Conference of the Prognostics and Health Management Society. The source dataset is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The scripts group alerts by retained fields, mask identifiers and count candidate boards. Use the material in accordance with its attribution, noncommercial and share-alike terms. Source files remain with their providers. Archived releases before v1.2.0 used a different distribution model. Use v1.2.0 to reproduce this article.
 - Jourdan and colleagues, [CiP acquisition repository](https://github.com/HannesJoern/interq_data_acquisition_public/tree/53cebcb638cb48b93d1f11c45f851a539994e71d). Only derived summaries and retrieval code are supplied. The original CSV and workbook files remain at source. Consult the repository for applicable terms.
 
 These source-specific licenses apply to the identified materials. No additional permission to redistribute the original engineering files or cylinder source records is implied.

@@ -24,6 +24,8 @@ if __name__=='__main__':
             proc=subprocess.run([sys.executable,'-B',cmd],cwd=cwd,env={**os.environ,'PYTHONIOENCODING':'utf-8'},capture_output=True)
             history.append(dict(step=step,command=cmd,source_sha256=hashlib.sha256((cwd/cmd).read_bytes()).hexdigest(),
                  elapsed_s=round(time.perf_counter()-start,3),exit=proc.returncode))
+            if cmd=='code/fetch.py':
+                print(proc.stdout.decode('utf8',errors='replace').strip().replace('\r\n','\n'),flush=True)
             if args.log:args.log.write_text(json.dumps(history,indent=2))
             if proc.returncode:
                 print(proc.stdout.decode('utf8',errors='replace')[-700:],proc.stderr.decode('utf8',errors='replace')[-1600:])

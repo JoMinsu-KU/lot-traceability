@@ -19,7 +19,7 @@ LABELS=['NA','FalseScrap','NotPossibleToRepair','NotYetClassified']
 sha=lambda x:hashlib.sha256(x).hexdigest()
 read=lambda p:json.loads(p.read_bytes())
 
-def load_inputs():
+def load_inputs(boards_only=False):
     source=read(HERE/'pinned_inputs.json')
     if (OLD/'protocols'/'pcb_inputs.json').is_file():
         for doc in read(OLD/'protocols'/'pcb_inputs.json'):
@@ -47,7 +47,7 @@ def load_inputs():
         else:sep=';'
         return name,list(csv.DictReader(io.StringIO(payload.decode('utf-8-sig')),delimiter=sep))
     with ThreadPoolExecutor(max_workers=4) as pool:
-        return dict(pool.map(download,source))
+        return dict(pool.map(download,[k for k in source if not boards_only or k.startswith('AOI')]))
 
 def csvbytes(header,rows):
     stream=io.StringIO()
@@ -205,8 +205,14 @@ def audit_cylinders(data):
 
 def main():
     if not __debug__:raise RuntimeError('Assertions must be enabled.')
-    data=load_inputs()
-    results={**audit_aois(data),**audit_cylinders(data)}
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--phme-only',action='store_true')
+    args=parser.parse_args()
+    data=load_inputs(args.phme_only)
+    results=audit_aois(data)
+    if not args.phme_only:
+        results.update(audit_cylinders(data))
     hashes={}
     for key,rows in results.items():
         raw=csvbytes(list(rows[0]),[list(row.values()) for row in rows])
