@@ -1,51 +1,57 @@
-# Which empty-tray records suffice to trace lots in serial assembly with unequal batch sizes?
+# Minimum empty-tray records for lot traceability in serial assembly with unequal batch sizes
 
-Research data, Python scripts and numerical results for the manuscript by **Minsu Jo, Namhyun Yoo, Beomseok Kim and Jinhong Yang**. Minsu Jo and Namhyun Yoo share first authorship.
+Research data and code · **Minsu Jo, Namhyun Yoo, Beomseok Kim and Jinhong Yang**. Minsu Jo and Namhyun Yoo share first authorship. Correspondence to Jinhong Yang, Inje University, Gimhae-si, Republic of Korea (jinhong@inje.ac.kr).
 
-[Download v1.0.0](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.0.0/lot-traceability-v1.0.0.zip) · [Reproduction guide](revision_02/REPRODUCE.md) · [Supplementary analyses](revision_02/guide/Online_Resource_1.md) · [Data sources and reuse](#data-sources-and-reuse)
+[Download v1.1.0](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.1.0/lot-traceability-v1.1.0.zip) · [Online Resource 1 (PDF)](revision_03/guide/Online_Resource_1.pdf) · [Supplementary analyses](revision_03/guide/Online_Resource_1.md) · [Source credits](#data-sources-and-reuse)
 
-A tray receives six cups of 50 sheets. Four stator cores consume 71 sheets each. A recipient knows how many sheets were issued and which cups opened during each order. Which empty-tray observations allow the recipient to exclude extra destinations, prove reported transfers or recover every quantity?
+A supplier opens six cups of 50 sheets to assemble four stator cores of 71 sheets each. Which individual refill observations settle a traceability inquiry? The analysis distinguishes excluding additional destinations (P), establishing every proposed transfer (N) and determining all shipped quantities (Q).
 
-## Try the stator example
+![Records needed for each 120-second arrival alignment and offsets resolved under two selection policies](figures/arrival.png)
 
-Download and extract the archive and open [stator.html](revision_02/demo/stator.html) in a browser. The English and Korean viewer works offline. Select the arrival clock, a 120-second bin and a 19-second offset. Observations before B03 and B05 resolve the quantities for that export. To cover every tested offset with one fixed selection, retain the observations before B02, B03, B05 and B06.
+For the simulated run, two records suffice if the alignment is known at selection. A single set specified before alignment is known requires four records to cover the 120 integer offsets. These are alternative views of one run. Identifier loss on two physical lines is evaluated separately. Neither archive records verified tray depletion.
 
-![Clock offsets requiring each observation and coverage obtained with fixed or after-export choices](figures/arrival.png)
+## Reproduce the current article
 
-These 120 alignments are alternative views of **one simulation**. The two physical datasets below test identifier loss. Neither records verified depletion of the tray.
-
-## Reproduce the analysis
-
-Run these commands at the repository root with Python 3.12. The first two checks use the standard library only.
+Use Python 3.12 with assertions enabled from the directory containing MANIFEST.sha256. Extract the entire release. The following check needs only the standard library. It verifies the supplied files, the stator bounds, additional clock and capacity results, anonymous cylinder histograms and 1,104 policy certificates. The basic check uses the deposited physical summaries.
 
 ~~~sh
-python -B revision_02/replay.py
-python -B tables/build.py --check
+python -B revision_03/reproduce.py
 ~~~
 
-The offline run checks file hashes, 32,384 observation combinations, 68,190 distinct cell intervals, 3,036 goal-specific minima and 18 common minima. The public manufacturing checks in this mode use the stored summaries. The [complete replay](revision_02/REPRODUCE.md) also processes the original public datasets and solves the transportation programs. It needs a network connection, about 321 MiB for the PCB cache and additional temporary space. The reference run used Windows and Python 3.12.7.
+To produce exactly **five figure PDFs and five table CSVs** from the available summaries, use a new output directory outside the repository. No network is needed after installing the packages.
 
 ~~~sh
 python -m pip install -r revision_01/requirements.txt
-python -B revision_02/replay.py --full
+python -B revision_03/reproduce.py --output ../article
 ~~~
+
+To retrieve the pinned PHME and CiP inputs, rerun the manufacturing analyses, generate schedules, solve the transportation and coverage programs and create the tables and figures, run the full option. Use a different new output directory.
+
+~~~sh
+python -B revision_03/reproduce.py --full --output ../article-full
+~~~
+
+The full option uses a temporary working copy. It needs network access and approximately 321 MiB for the PCB cache, plus temporary space. The PHME_DATA environment variable can specify a new cache directory. Calculations were checked on Windows with Python 3.12.7. Figure commands use Matplotlib 3.9.2 with DejaVu Sans. The deposited PDFs were rendered with FreeType 2.12.1. Other builds can change text placement. The raw controller files are not distributed. Reproduction of the stator case starts with the released anonymized times and sheet tokens.
 
 ## Locate a result
 
-| Manuscript result | Table or data | How to check it |
-|---|---|---|
-| Stator reference | [Table 1](tables/Table1.csv) · [ledger](data/stator_reduced.json) | [Six admissions, 284 picks and 16 remaining pieces](revision_02/method/) |
-| Alternative sets of observations | [Table 2](tables/Table2.csv) · [all cases](revision_02/cross/cases.csv) | [Interpretation and keys](revision_02/cross/goals.md) |
-| Clock resolution and one fixed choice | [Table 3](tables/Table3.csv) · [coverage](revision_02/cross/fixed.csv) | [Interval rules](revision_02/method/criteria.py) |
-| Assumed tray capacity | [Table 4](tables/Table4.csv) · [52 settings](revision_02/cross/capacity_summary.csv) | [Flow check](revision_02/audit/verify_flow.py) · [event enumeration](revision_02/audit/verify_capacity.py) |
-| Budget comparison | [Table 5](tables/Table5.csv) · [480 additional schedules](revision_01/validation/schedules.json) | [Paired results](revision_01/validation/stress.csv) |
-| Other data | [Hinges](runs/hinge_summary.csv) · [PCB](revision_02/fields/aoi_bounds.csv) · [cylinders](revision_02/fields/cylinder_bounds.csv) | [Masking rules and controls](revision_02/fields/methods.md) |
+| Article item | Data, outputs and checks |
+|---|---|
+| Fig. 1 and Table 1 | [Procedure](figures/Fig1.pdf), [reference allocation](tables/Table1.csv), [anonymous records](revision_02/method/) |
+| Fig. 2 and Table 2 | [Quantity intervals](figures/Fig2.pdf), [selected subsets](tables/Table2.csv), [one lot or all lots](revision_03/evidence/lot_minima.csv) |
+| Fig. 3 and Table 3 | [Clock alignment](figures/Fig3.pdf), [integer grid](tables/Table3.csv), [continuous offsets](revision_03/evidence/phase_summary.csv), [tied choices](revision_03/evidence/fixed_choices.csv) |
+| Fig. 4 and Table 4 | [Capacity](figures/Fig4.pdf), [order records](tables/Table4.csv), [joint design](revision_03/joint/design.md), [joint results](revision_03/joint/joint_summary.csv) |
+| Table 5 | [Schedule comparison](tables/Table5.csv), [additional schedules](revision_01/validation/stress.csv), [optimality certificates](revision_03/evidence/policy_certificates.csv) |
+| Fig. 5 | [Two physical datasets](figures/Fig5.pdf), [masking protocol](revision_02/fields/methods.md), [both single-query means](revision_03/evidence/cylinder_comparison.csv) |
+| Additional analyses | [Hinges](runs/hinge_summary.csv), [board budgets](revision_01/field/board_budget.csv), [material change windows](revision_01/ocel/change_results.csv), [integer checks](revision_03/evidence/README.md) |
 
-The current table numbers are in [tables](tables/). Table 3 expands the shared 60-second row by marker and goal. Values are supplied before rounding. Earlier calculations remain in the root and revision_01 directories. The revision_02 directory contains the extended criteria, crossed tests and audits. References to a review in study protocols describe an internal mock review.
+The five current figures are in [figures](figures/) and their generator is [figures.py](revision_03/artwork/figures.py). The monochrome panels use explicit values, line patterns, markers and hatching. Scripts in earlier directories preserve the original analysis sequence. Their old figure numbers do not apply to this version. Table 3 expands the shared 60-second row into six rows. A code such as 2356 means the observations immediately before B02, B03, B05 and B06.
 
-- **P** excludes links absent from the reference. **N** requires all reference links to be present. **Q** fixes shipped cell quantities.
-- A selection such as 235 means before cups B02, B03 and B05. In earlier schedule output the same boundaries are numbered after cups 1, 2 and 4.
-- The clock tests and capacity tests use separate designs. The final inventory column does not enter the shipped width or the candidate count.
+The [offline viewer](revision_02/demo/stator.html) provides the original separate clock and capacity experiments. Download the archive and open the HTML file locally. For the new joint experiment see [the joint results](revision_03/joint/joint_summary.csv). Both sweeps reuse the same four simulated cores. The 49,920 joint settings include the nonbinding time conditions.
+
+## Funding
+
+This work was supported in part by the Institute of Information and Communications Technology Planning and Evaluation (IITP)—Innovative Human Resource Development for Local Intellectualization Program grant funded by Korean Government Ministry of Science and ICT (MSIT) under Grant (IITP-2026-RS-2024-00436773).
 
 ## Data sources and reuse
 

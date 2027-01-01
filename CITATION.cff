@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite the version of the research materials used for your analysis."
-title: "Which empty-tray records suffice to trace lots in serial assembly with unequal batch sizes?"
+title: "Minimum empty-tray records for lot traceability in serial assembly with unequal batch sizes"
 type: software
 authors:
   - family-names: Jo
@@ -12,4 +12,4 @@ authors:
   - family-names: Yang
     given-names: Jinhong
 repository-code: "https://github.com/JoMinsu-KU/lot-traceability"
-version: "1.0.0"
+version: "1.1.0"
