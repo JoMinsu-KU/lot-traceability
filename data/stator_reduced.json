@@ -1,0 +1,78 @@
+{
+  "ledger": {
+    "sizes": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "opened": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3
+    ],
+    "draws": [
+      71,
+      71,
+      71,
+      71
+    ]
+  },
+  "reference_including_residual": [
+    [
+      50,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      21,
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      42,
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      50,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      13,
+      37,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      34,
+      16
+    ]
+  ],
+  "origin": "One archived Isaac Sim stator trace; cell counts from unit IDs, residual last. This is a reduced export.",
+  "source_sha256": {
+    "core1.json": "3f4ed18ed99cbe86b55c7ed1447e92120207017d9ca3a55941ba813df5a90886",
+    "core2.json": "d476def1320e82e9561107430ea557f6e50d82c8b2baeb5a86c809c3511a40c4",
+    "core3.json": "611fe4c4acce1e33ea8c57f4eac54f14540fe70a455bc77f724c07ee965d4665",
+    "core4.json": "c50347a6834254031489c20b9edd9738f59658d5b9fa17e2faf90fbec0d512c9",
+    "cup_line.json": "1ed3560f2a73460f3f9c1f431159d09f3a65dc9dbf6187ad7f2ea27526a2e28c"
+  }
+}

@@ -1,0 +1,4 @@
+type,description,listed,matched,unmatched
+1,part too short,99,91,8
+2,part uneven clamped,41,37,4
+3,miscellaneous process errors not visible in process data,11,4,7

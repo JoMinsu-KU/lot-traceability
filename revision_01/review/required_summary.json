@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "started_utc": "2027-01-01T13:10:37.769914+00:00",
+  "finished_utc": "2027-01-01T13:10:47.900771+00:00",
+  "elapsed_s": 10.13048259995412,
+  "python": "3.12.7",
+  "sha256": {
+    "required.py": "504489ec704be9b608d763f7bf9b5b48d73aef1d231d31b071581499c685e979",
+    "required_plan.md": "27763104fec8c7903333ad150c1a57550d6f73eb0ca2e3be8a8e826e0748051b",
+    "bounds.py": "e4069afe2c2805124a008c7d52b4b8316ff549057bf0fe547f611402cba5bcd7",
+    "designs.json": "0a8b6c9269890f6714e884a12ab94433db94170ec2e68409d22593939e923065"
+  },
+  "small": {
+    "n": 7279,
+    "residual": 1818,
+    "P_N_Q": 6680,
+    "P_N_lt_Q": 89,
+    "P_lt_N_Q": 510,
+    "nonunique_N": 29,
+    "max_N_choices": 3
+  },
+  "counts": {
+    "events": 1336395,
+    "sets": 67183,
+    "P_sets": 57625,
+    "N_sets": 55806,
+    "Q_sets": 55555,
+    "P_not_N": 1819,
+    "N_not_Q": 251
+  },
+  "original24": {
+    "n": 24,
+    "residual": 15,
+    "P_N_Q": 11,
+    "P_N_lt_Q": 7,
+    "P_lt_N_Q": 6,
+    "nonunique_N": 1,
+    "max_N_choices": 2
+  },
+  "original24_masks": 1070,
+  "original26_masks": 1204,
+  "mismatches": 0
+}

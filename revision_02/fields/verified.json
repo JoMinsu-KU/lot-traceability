@@ -1,0 +1,18 @@
+{
+  "python": "3.12.7",
+  "requests": "2.32.3",
+  "source_sha256": "c7db689be6d5cfeb44abc759253e804a73100923c08f7b6cbec4682de3e60799",
+  "input_manifest_sha256": "9813b123f32de53e76b9e84b7189ef8fe9e6e36a3776016b32f1f9e8b57296a9",
+  "output_sha256": {
+    "aoi_operator_repair.csv": "5f98dc577ee077503aafad2bc3a8f46195311c5ee77957de9558cd0b749e6d19",
+    "aoi_recovery.csv": "905ef4c25abdfee2bd88568743232508fde1a60ab12d302143d20979f0dfcba4",
+    "aoi_bounds.csv": "b68cf5827bb8b99aa96bc39d45e1c4fd9f4922e81b184cf9953dcf00259176a8",
+    "aoi_export_digests.csv": "62ed370123408bd3edde0a7628161cd79d11d2e5078550a55d39a1f8eab77c6b",
+    "aoi_board_histograms.csv": "8cb9764f98f9893a2daadd2f097581bb6a72300ef03e0abcf74776a9b7c3ae4e",
+    "cylinder_coverage.csv": "34ca299cc93c68b3a59d97512190135114abd907643f56536565098fd990784e",
+    "cylinder_bounds.csv": "a8c0cb7e380ef31d9db1044cd422f40c6cbd5e7382c189f4d2d673935522cbb3"
+  },
+  "source_order_shuffle_seed": 7179,
+  "shuffled_views_identical": true,
+  "all_checks_passed": true
+}

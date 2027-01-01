@@ -1,0 +1,15 @@
+{
+  "n_primary_comparisons": 14,
+  "source_sha256_verified": 6,
+  "all_primary_matches": true,
+  "anomaly_rows": 151,
+  "anomaly_unique": 151,
+  "matched_classes": {
+    "1": 91,
+    "2": 37,
+    "3": 4
+  },
+  "unknown_rod_days": 34,
+  "missing_rod_qc": 262,
+  "both_sides_complete": 505
+}

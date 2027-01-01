@@ -1,0 +1,65 @@
+{
+  "files": {
+    "production logs/production_log_sawing.xlsx": {
+      "columns": [
+        "Date",
+        "Time",
+        "Event"
+      ],
+      "sha256": "ae9ab7d96808f69e7eff938655efb96fdc205eb3abe672e230c2d314ee02e5b0",
+      "bytes": 10182,
+      "rows": 3,
+      "recorded_empty": 0
+    },
+    "production logs/production_log_milling.xlsx": {
+      "columns": [
+        "Date",
+        "Time",
+        "Event"
+      ],
+      "sha256": "0d26ca5fe6061438269ba5a6cbb2d4f472fb642d60283e3e9201ea2838283214",
+      "bytes": 11291,
+      "rows": 22,
+      "recorded_empty": 0
+    },
+    "production logs/production_log_turning.xlsx": {
+      "columns": [
+        "Date",
+        "Time",
+        "Event"
+      ],
+      "sha256": "6fbf122432c65b119080a8241bfbbc925ad204e46cf819d12e0dbd2451742f80",
+      "bytes": 10370,
+      "rows": 6,
+      "recorded_empty": 0
+    }
+  },
+  "new_material_markers": [
+    "2022-09-27T14:46:00.000000000",
+    "2022-10-07T11:00:00.000000000"
+  ],
+  "conflicting_windows": 0,
+  "duplicate_scans_in_cohort": 0,
+  "unmapped": 1,
+  "dated_n": 801,
+  "minimum_s": [
+    96.0,
+    775.0
+  ],
+  "within_60s": [
+    0,
+    0
+  ],
+  "within_300s": [
+    1,
+    0
+  ],
+  "same_minute": [
+    0,
+    0
+  ],
+  "active_days": [
+    "2022-08-16 09:04:59",
+    "2022-10-31 15:15:24"
+  ]
+}

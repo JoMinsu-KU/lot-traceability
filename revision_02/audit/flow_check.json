@@ -1,0 +1,92 @@
+{
+  "scenarios": 1012,
+  "mask_evaluations": 32384,
+  "distinct_ranks": 2273,
+  "checked_cells_including_inventory": 68190,
+  "lower_upper_checks": 136380,
+  "complete_minimum_sets_compared": 3036,
+  "all_phase_minimum_sets": 18,
+  "fixed_mask_coverage_rows": 576,
+  "cup_frequency_rows": 90,
+  "timing_phase_groups_per_goal": 6,
+  "reviewer_capacity_columns": [
+    "P_links",
+    "N_links",
+    "width",
+    "kP",
+    "kN",
+    "kQ"
+  ],
+  "reviewer_capacity_summary": {
+    "50": [
+      9,
+      9,
+      0,
+      0,
+      0,
+      0
+    ],
+    "51": [
+      16,
+      9,
+      19,
+      3,
+      0,
+      4
+    ],
+    "54": [
+      16,
+      8,
+      76,
+      3,
+      1,
+      4
+    ],
+    "70": [
+      16,
+      8,
+      256,
+      3,
+      2,
+      4
+    ],
+    "71": [
+      16,
+      6,
+      264,
+      3,
+      2,
+      4
+    ],
+    "100": [
+      16,
+      6,
+      336,
+      3,
+      3,
+      4
+    ],
+    "300": [
+      16,
+      6,
+      336,
+      3,
+      3,
+      4
+    ]
+  },
+  "mismatches": 0,
+  "sha256": {
+    "verify_flow.py": "c1978ea57174d2ade4e350c931eea8b49ca4c36f3c20177f3b7d61855f3a5848",
+    "inputs.csv": "4c46b3ce98bf7ba1b0e014bd6dda8661a37d333d5ea00955b9599df67eac8f4b",
+    "ledger.csv": "da9a6fb68aaafb272a14cf7f3d102263991288738e458c4daf260bf0f1f1bdad",
+    "ranks.csv": "1af99393f75b8ea7f4a005b784817f45cee007aad96d4ecb790050e456382d67",
+    "cases.csv": "9f38bf2c298e9be55641695798ade07c81b25a5014e9e80301067b8e96284601",
+    "bounds.csv": "1ebe146aa331cc5bc7bcca2e6a685d76abf1126c82b061af9abdaa2db738d4aa",
+    "minima.csv": "771b919afd7ee93d28fdcb28459570f84bca5ac9791983fc14ecafac20a98c61",
+    "capacity_summary.csv": "5773b5a74e7003af095a4c12fe290157623f9213b95a70166a070d99830815a7",
+    "time_summary.csv": "cc2545e7334f36097e71824befdc0d88ee088b9e4b302097d79d96270a26321a",
+    "fixed.csv": "097782c3ba34b08083bdd0b19cd4051d5e6bf247f2a66928fbe59fc1848e3a9e",
+    "frequency.csv": "26412148ad2ef9ceef1909ddfe04574952f23781bb57f7e2d9913e38c5cdc455"
+  }
+}

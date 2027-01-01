@@ -1,0 +1,7 @@
+split,operator,NA,FalseScrap,NotPossibleToRepair,NotYetClassified,total
+training,Good,30261,0,0,0,30261
+training,Bad,0,139,995,222,1356
+testing,Good,13062,0,0,0,13062
+testing,Bad,0,65,482,75,622
+total,Good,43323,0,0,0,43323
+total,Bad,0,204,1477,297,1978

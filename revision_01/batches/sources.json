@@ -1,0 +1,89 @@
+{
+  "training": {
+    "url": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_training.csv.zip",
+    "sha256": "a1bfec7626dfce694fe3f8a0a3e087a533d83d15c3530786bfcaf7723fea9c11",
+    "bytes": 135980,
+    "csv_sha256": "a8a64124e95e4c4d1eb278e1bd5a567fb494ef2d96e28e1e1725017b850dd91c",
+    "fields": [
+      "PanelID",
+      "FigureID",
+      "MachineID",
+      "ComponentID",
+      "PinNumber",
+      "AOILabel",
+      "OperatorLabel",
+      "RepairLabel"
+    ],
+    "n": 31617,
+    "panels": 1924,
+    "boards": 13446,
+    "locations": 27514,
+    "raw_counts": {
+      "OperatorLabel": {
+        "Good": 30261,
+        "Bad": 1356
+      },
+      "RepairLabel": {
+        "NA": 30261,
+        "FalseScrap": 139,
+        "NotPossibleToRepair": 995,
+        "NotYetClassified": 222
+      },
+      "MachineID": {
+        "A": 20879,
+        "B": 10738
+      }
+    },
+    "duplicates": 0,
+    "operator_repair_counts": {
+      "('Good', 'NA')": 30261,
+      "('Bad', 'FalseScrap')": 139,
+      "('Bad', 'NotPossibleToRepair')": 995,
+      "('Bad', 'NotYetClassified')": 222
+    }
+  },
+  "testing": {
+    "url": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_testing.csv.zip",
+    "sha256": "02352e3a44d2343bf34d9c5ca18e94644e54bbf6606520d4b380b1da863b2b87",
+    "bytes": 59749,
+    "csv_sha256": "7d2f2ca7b4c9622af861a28caf9d6ae2ba52c8fe5f853b2d291dec069c5127aa",
+    "fields": [
+      "PanelID",
+      "FigureID",
+      "MachineID",
+      "ComponentID",
+      "PinNumber",
+      "AOILabel",
+      "OperatorLabel",
+      "RepairLabel"
+    ],
+    "n": 13684,
+    "panels": 831,
+    "boards": 5849,
+    "locations": 12056,
+    "raw_counts": {
+      "OperatorLabel": {
+        "Good": 13062,
+        "Bad": 622
+      },
+      "RepairLabel": {
+        "NA": 13062,
+        "NotPossibleToRepair": 482,
+        "FalseScrap": 65,
+        "NotYetClassified": 75
+      },
+      "MachineID": {
+        "A": 8896,
+        "B": 4788
+      }
+    },
+    "duplicates": 0,
+    "operator_repair_counts": {
+      "('Good', 'NA')": 13062,
+      "('Bad', 'NotPossibleToRepair')": 482,
+      "('Bad', 'FalseScrap')": 65,
+      "('Bad', 'NotYetClassified')": 75
+    }
+  },
+  "panel_overlap": 0
+}

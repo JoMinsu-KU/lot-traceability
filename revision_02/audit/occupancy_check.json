@@ -1,0 +1,11 @@
+{
+  "ledgers": 7279,
+  "with_residual": 1818,
+  "histories": 1336395,
+  "masks": 67183,
+  "two_capacities": 134366,
+  "capacities_extended": 356798,
+  "physical_range": 356551,
+  "mismatches": 0,
+  "source_sha256": "4e2f89524bb87e530f674d53cbb67f9ac3a7a3511a31c2155dd28d4a5aaddd3d"
+}

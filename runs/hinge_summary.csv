@@ -1,0 +1,7 @@
+side,width,coils,boxes,packed,remaining,actual,possible,necessary,strict_errors,fifo_missing,fifo_extra,fifo_wrong_counts
+male,1,4,290,2900,7,336,336,336,0,0,0,0
+male,5,4,290,2900,7,336,390,275,0,0,0,0
+male,10,4,290,2900,7,336,410,260,0,0,0,0
+female,1,4,290,2900,7,340,340,340,0,0,0,0
+female,5,4,290,2900,7,340,385,265,0,0,0,0
+female,10,4,290,2900,7,340,420,250,0,0,0,0

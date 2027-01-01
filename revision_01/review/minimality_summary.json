@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "started_utc": "2027-01-01T13:00:48.130533+00:00",
+  "finished_utc": "2027-01-01T13:00:53.011410+00:00",
+  "elapsed_s": 4.880309500033036,
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "code_sha256": "3bf12ac69da0ca4b26856e68dae775971d896d53447212029a787de9a69bbccb",
+  "plan_sha256": "5a1dd28cb28bf9dba9fddacea4e02115778034f280760a90273aaeaee2df954e",
+  "ledgers": 7279,
+  "with_remainder": 1818,
+  "ledger_subset_tests": 67183,
+  "label_histories_including_notional_sink": 197235,
+  "more_cuts_for_counts": 599,
+  "grid_checks": 901,
+  "original_schedules": 26,
+  "original_masks": 871,
+  "mismatches": 0
+}

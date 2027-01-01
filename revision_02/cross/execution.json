@@ -1,0 +1,30 @@
+{
+  "start_utc": "2027-01-01T16:05:18.838583+00:00",
+  "end_utc": "2027-01-01T16:06:03.702531+00:00",
+  "elapsed_seconds": 44.864,
+  "joint": 32384,
+  "clock": 30720,
+  "capacity": 1664,
+  "earliest_vectors": 2273,
+  "checked_intervals": 68190,
+  "checked_bounds": 136380,
+  "mismatches": 0,
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "sha256": {
+    "cross.py": "a8bfaaacf3f0619cb98aba48a008502c32d75845f1d7f50fe85bce140b04227d",
+    "stator_reduced.json": "9c221cbf983b5b273c8beee67ca3d221c13c9b891d6552522e94d5039635914f",
+    "time_ranks.json": "e83318c1b3d2601ce59061737c43a437677be4627ce195e9549f6ee958df54f2",
+    "protocol.md": "99f272709df0da9d56693ab6aa32a76bd1393d6fea93fc1b09867f84baa04339",
+    "bounds.csv": "1ebe146aa331cc5bc7bcca2e6a685d76abf1126c82b061af9abdaa2db738d4aa",
+    "capacity_summary.csv": "5773b5a74e7003af095a4c12fe290157623f9213b95a70166a070d99830815a7",
+    "cases.csv": "9f38bf2c298e9be55641695798ade07c81b25a5014e9e80301067b8e96284601",
+    "fixed.csv": "097782c3ba34b08083bdd0b19cd4051d5e6bf247f2a66928fbe59fc1848e3a9e",
+    "frequency.csv": "26412148ad2ef9ceef1909ddfe04574952f23781bb57f7e2d9913e38c5cdc455",
+    "inputs.csv": "4c46b3ce98bf7ba1b0e014bd6dda8661a37d333d5ea00955b9599df67eac8f4b",
+    "ledger.csv": "da9a6fb68aaafb272a14cf7f3d102263991288738e458c4daf260bf0f1f1bdad",
+    "minima.csv": "771b919afd7ee93d28fdcb28459570f84bca5ac9791983fc14ecafac20a98c61",
+    "ranks.csv": "1af99393f75b8ea7f4a005b784817f45cee007aad96d4ecb790050e456382d67",
+    "time_summary.csv": "cc2545e7334f36097e71824befdc0d88ee088b9e4b302097d79d96270a26321a"
+  }
+}

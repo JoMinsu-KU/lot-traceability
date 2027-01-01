@@ -1,0 +1,7 @@
+side,width,actual,necessary,possible
+male,1,336,336,336
+male,5,336,275,390
+male,10,336,260,410
+female,1,340,340,340
+female,5,340,265,385
+female,10,340,250,420

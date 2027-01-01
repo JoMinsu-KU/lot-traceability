@@ -1,0 +1,7 @@
+marker,seconds,phases,minimum,maximum,lists,counts
+on_bed,60.0,60,9,9,60,60
+on_bed,120.0,120,9,13,31,4
+on_bed,300.0,300,10,16,0,0
+arrival,60.0,60,9,9,60,60
+arrival,120.0,120,9,11,74,56
+arrival,300.0,300,9,16,31,31

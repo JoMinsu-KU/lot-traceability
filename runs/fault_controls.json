@@ -1,0 +1,222 @@
+{
+  "invalid": {
+    "ledger": {
+      "sizes": [
+        2,
+        3
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "draws": [
+        3,
+        2
+      ]
+    },
+    "first_order_available": 2,
+    "first_order_demand": 3,
+    "final_net_inventory": 0,
+    "rejected": true,
+    "reason": "inventory deficit"
+  },
+  "compatible": {
+    "ledger": {
+      "sizes": [
+        2,
+        3
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "draws": [
+        3,
+        2
+      ]
+    },
+    "rows": [
+      "A",
+      "B"
+    ],
+    "columns": [
+      1,
+      2
+    ],
+    "no_certificate_lower": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "no_certificate_upper": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "with_empty_before_B_lower": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "with_empty_before_B_upper": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "histories": [
+      {
+        "history": "empty_before_B",
+        "events": [
+          [
+            "open",
+            "A",
+            "A1",
+            "A2"
+          ],
+          [
+            "take",
+            "1",
+            "A1",
+            "A2"
+          ],
+          [
+            "open",
+            "B",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          [
+            "take",
+            "1",
+            "B1"
+          ],
+          [
+            "finish",
+            "1",
+            "A1",
+            "A2",
+            "B1"
+          ],
+          [
+            "take",
+            "2",
+            "B2",
+            "B3"
+          ],
+          [
+            "finish",
+            "2",
+            "B2",
+            "B3"
+          ]
+        ],
+        "empty_at_opening": [
+          true,
+          true
+        ],
+        "counts": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "missed_positive_links": [],
+        "true_links": 3
+      },
+      {
+        "history": "A2_remains_before_B",
+        "events": [
+          [
+            "open",
+            "A",
+            "A1",
+            "A2"
+          ],
+          [
+            "take",
+            "1",
+            "A1"
+          ],
+          [
+            "open",
+            "B",
+            "B1",
+            "B2",
+            "B3"
+          ],
+          [
+            "take",
+            "1",
+            "B1",
+            "B2"
+          ],
+          [
+            "finish",
+            "1",
+            "A1",
+            "B1",
+            "B2"
+          ],
+          [
+            "take",
+            "2",
+            "A2",
+            "B3"
+          ],
+          [
+            "finish",
+            "2",
+            "A2",
+            "B3"
+          ]
+        ],
+        "empty_at_opening": [
+          true,
+          false
+        ],
+        "counts": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "missed_positive_links": [
+          [
+            "A",
+            2
+          ]
+        ],
+        "true_links": 4
+      }
+    ]
+  }
+}

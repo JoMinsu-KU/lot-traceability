@@ -1,0 +1,13 @@
+split,key,reference,required,possible,extra,missed
+training,PFC,296,296,296,0,0
+training,PF,296,296,296,0,0
+training,PC,296,262,390,94,0
+training,P,296,42,1246,950,0
+testing,PFC,136,136,136,0,0
+testing,PF,136,136,136,0,0
+testing,PC,136,122,192,56,0
+testing,P,136,26,621,485,0
+total,PFC,432,432,432,0,0
+total,PF,432,432,432,0,0
+total,PC,432,384,582,150,0
+total,P,432,68,1867,1435,0

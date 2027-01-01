@@ -1,0 +1,293 @@
+{
+  "small": {
+    "ledgers": 1818,
+    "vectors": 7283,
+    "label_sequences": 86460,
+    "subsets": 70446,
+    "shipped_cells": 772605,
+    "N_without_P": 19,
+    "P_without_N": 1244
+  },
+  "stator": {
+    "all_cases": 32384,
+    "conditions": 1012,
+    "tested_goals": 97152,
+    "distinct_release_vectors": 2273,
+    "matched_shipped_cells": 54552,
+    "fixed_sets": [
+      {
+        "marker": "on_bed",
+        "seconds": "60",
+        "goal": "P",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "60",
+        "goal": "N",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "60",
+        "goal": "Q",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "120",
+        "goal": "P",
+        "minimal_example_before": "235",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "120",
+        "goal": "N",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "120",
+        "goal": "Q",
+        "minimal_example_before": "2356",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "300",
+        "goal": "P",
+        "minimal_example_before": "235",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "300",
+        "goal": "N",
+        "minimal_example_before": "35",
+        "distinct_intervals_after": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "on_bed",
+        "seconds": "300",
+        "goal": "Q",
+        "minimal_example_before": "2356",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "marker": "arrival",
+        "seconds": "60",
+        "goal": "P",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "arrival",
+        "seconds": "60",
+        "goal": "N",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "arrival",
+        "seconds": "60",
+        "goal": "Q",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "arrival",
+        "seconds": "120",
+        "goal": "P",
+        "minimal_example_before": "235",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "arrival",
+        "seconds": "120",
+        "goal": "N",
+        "minimal_example_before": "-",
+        "distinct_intervals_after": []
+      },
+      {
+        "marker": "arrival",
+        "seconds": "120",
+        "goal": "Q",
+        "minimal_example_before": "2356",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "marker": "arrival",
+        "seconds": "300",
+        "goal": "P",
+        "minimal_example_before": "235",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "arrival",
+        "seconds": "300",
+        "goal": "N",
+        "minimal_example_before": "35",
+        "distinct_intervals_after": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "marker": "arrival",
+        "seconds": "300",
+        "goal": "Q",
+        "minimal_example_before": "2356",
+        "distinct_intervals_after": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  "discrepancies": 0
+}

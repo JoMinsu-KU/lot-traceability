@@ -1,0 +1,159 @@
+{
+  "revision": "53cebcb638cb48b93d1f11c45f851a539994e71d",
+  "url": "https://raw.githubusercontent.com/HannesJoern/interq_data_acquisition_public/53cebcb638cb48b93d1f11c45f851a539994e71d/",
+  "inputs": {
+    "assembly": {
+      "sha256": "f29b8e959dd682b5415372278865d7f30fd2beb6c5d66627939615a03202aa63",
+      "source": "meta/data/pneumatic_cylinders_qc_data.csv",
+      "bytes": 19916,
+      "fields": [
+        "part_id_cylinder_bottom",
+        "part_id_piston_rod",
+        "rework",
+        "pressure"
+      ],
+      "nrows": 802,
+      "field_counts": {
+        "4": 802
+      }
+    },
+    "bottom_qc": {
+      "sha256": "0e9dbdd893cdef54d9c2fa0af84f2942c4f67579ec3dfed734598098f4c0c742",
+      "source": "meta/data/cylinder_bottoms_qc_data.csv",
+      "bytes": 27620,
+      "fields": [
+        "part_id",
+        "surface_roughness",
+        "parallelism",
+        "groove_depth",
+        "groove_diameter"
+      ],
+      "nrows": 846,
+      "field_counts": {
+        "5": 846
+      }
+    },
+    "rod_qc": {
+      "sha256": "a21ed48f50f9f451ae99c10c950f1ac271cdcc8291b9d94bb95d0b7a761ee84b",
+      "source": "meta/data/piston_rods_qc_data.csv",
+      "bytes": 15471,
+      "fields": [
+        "part_id",
+        "coaxiality",
+        "diameter",
+        "length"
+      ],
+      "nrows": 583,
+      "field_counts": {
+        "4": 583
+      }
+    },
+    "anomalies": {
+      "sha256": "5aabd2fcd4b1d5b392c9a5181f1750e2df91d6462792caddf7d70f193333d0dd",
+      "source": "meta/data/anomalous_parts_detailed.csv",
+      "bytes": 1963,
+      "fields": [
+        "part_id",
+        "anomaly_class",
+        "",
+        "anomaly_classes",
+        "anomaly_description"
+      ],
+      "nrows": 151,
+      "field_counts": {
+        "5": 151
+      }
+    },
+    "rod_scans": {
+      "sha256": "60aaaf4b538a29159242a96b1fa191783696d7a25a62f03aca4023d4109906a1",
+      "source": "process/turning/data/all_scan_timestamps.csv",
+      "bytes": 27564,
+      "fields": [
+        "id",
+        " timestamp"
+      ],
+      "nrows": 950,
+      "field_counts": {
+        "3": 950
+      }
+    },
+    "bottom_scans": {
+      "sha256": "9553418d48b167f8b517351e536428e0a07d452e00eab24beb011004d0e73f85",
+      "source": "process/sawing/data/sawing_machine_scan_timestamps.csv",
+      "bytes": 40837,
+      "fields": [
+        "id",
+        " timestamp",
+        " weight",
+        " anomaly"
+      ],
+      "nrows": 985,
+      "field_counts": {
+        "4": 985
+      }
+    }
+  },
+  "assembly_rows": 802,
+  "distinct_pairs": 802,
+  "assembly_rework": {
+    "n": 750,
+    "y": 52
+  },
+  "anomaly_classes": {
+    "1": 99,
+    "3": 11,
+    "2": 41
+  },
+  "bottom": {
+    "ambiguous_dates": 0,
+    "missing_dates": 1,
+    "unique_dates": 13,
+    "n_scan_ids": 984,
+    "scan_count": 985,
+    "raw_dates": [
+      "2022-08-16T00:00:00",
+      "2022-08-19T00:00:00",
+      "2022-08-22T00:00:00",
+      "2022-09-09T00:00:00",
+      "2022-09-26T00:00:00",
+      "2022-09-27T00:00:00",
+      "2022-09-28T00:00:00",
+      "2022-10-04T00:00:00",
+      "2022-10-05T00:00:00",
+      "2022-10-07T00:00:00",
+      "2022-10-10T00:00:00",
+      "2022-10-27T00:00:00",
+      "2022-10-31T00:00:00"
+    ],
+    "unique_ids": 802,
+    "duplicate_excess": 0,
+    "missing_qc": 0,
+    "qc_not_used": 43,
+    "anomaly_intersection": 132,
+    "anomaly_missing": 19
+  },
+  "rod": {
+    "ambiguous_dates": 0,
+    "missing_dates": 34,
+    "unique_dates": 9,
+    "n_scan_ids": 950,
+    "scan_count": 950,
+    "raw_dates": [
+      "2022-09-06T00:00:00",
+      "2022-09-09T00:00:00",
+      "2022-09-12T00:00:00",
+      "2022-09-27T00:00:00",
+      "2022-10-07T00:00:00",
+      "2022-10-10T00:00:00",
+      "2022-10-11T00:00:00",
+      "2022-10-17T00:00:00",
+      "2022-11-04T00:00:00"
+    ],
+    "unique_ids": 802,
+    "duplicate_excess": 0,
+    "missing_qc": 262,
+    "qc_not_used": 43,
+    "anomaly_intersection": 0,
+    "anomaly_missing": null
+  }
+}

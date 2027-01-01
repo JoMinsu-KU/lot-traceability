@@ -1,0 +1,4 @@
+# Preserve the bytes recorded by the replay manifest, including mixed line endings.
+* -text
+*.png binary
+*.zip binary

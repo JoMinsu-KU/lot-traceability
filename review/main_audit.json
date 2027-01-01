@@ -1,0 +1,119 @@
+{
+  "natural_periods": {
+    "rows": 901,
+    "confirmatory": 900,
+    "deviations": 0
+  },
+  "checkpoint_retention": {
+    "histories": 26,
+    "optima": 155,
+    "random_rows": 19840,
+    "greedy_rows": 155,
+    "irregular_k4_even_minus_optimal": [
+      11,
+      3,
+      11,
+      16,
+      11,
+      15,
+      11,
+      1,
+      10,
+      2,
+      6,
+      7,
+      25,
+      1,
+      15,
+      10,
+      10,
+      2,
+      11,
+      11,
+      9,
+      5,
+      13,
+      10
+    ]
+  },
+  "hinge_ocel": {
+    "archive_sha256": "4464fd4028dcd2f11ad593b6bdfa4c2ffe91e71e9d6d0892fc2b2fec51e93461",
+    "coil_source": "XML object relationships",
+    "admissions": 2907,
+    "packs": 290,
+    "empty_after_pack": 290,
+    "remaining": 7,
+    "matched_cells": 6960,
+    "matched_summary_rows": 6,
+    "admission_pack_equal_timestamps": 0,
+    "residual_by_coil": {
+      "male": {
+        "o_steelcoil_1": 7
+      },
+      "female": {
+        "o_steelcoil_1": 7
+      }
+    }
+  },
+  "tray_capacity": {
+    "capacities_checked": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "infeasible": [
+      49
+    ],
+    "cell_bounds_verified": 1530,
+    "method": "unit-action DP allowing every capacity-feasible within-bin opening rank"
+  }
+}

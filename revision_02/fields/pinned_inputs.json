@@ -1,0 +1,18 @@
+{
+  "AOI_training.csv.zip": {
+    "sha256": "a1bfec7626dfce694fe3f8a0a3e087a533d83d15c3530786bfcaf7723fea9c11",
+    "url": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_training.csv.zip"
+  },
+  "AOI_testing.csv.zip": {
+    "sha256": "02352e3a44d2343bf34d9c5ca18e94644e54bbf6606520d4b380b1da863b2b87",
+    "url": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_testing.csv.zip"
+  },
+  "assembly": {
+    "sha256": "f29b8e959dd682b5415372278865d7f30fd2beb6c5d66627939615a03202aa63",
+    "url": "https://raw.githubusercontent.com/HannesJoern/interq_data_acquisition_public/53cebcb638cb48b93d1f11c45f851a539994e71d/meta/data/pneumatic_cylinders_qc_data.csv"
+  },
+  "anomalies": {
+    "sha256": "5aabd2fcd4b1d5b392c9a5181f1750e2df91d6462792caddf7d70f193333d0dd",
+    "url": "https://raw.githubusercontent.com/HannesJoern/interq_data_acquisition_public/53cebcb638cb48b93d1f11c45f851a539994e71d/meta/data/anomalous_parts_detailed.csv"
+  }
+}

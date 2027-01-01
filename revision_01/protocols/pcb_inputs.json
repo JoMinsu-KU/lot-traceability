@@ -1,0 +1,58 @@
+[
+  {
+    "file": "AOI_training.csv.zip",
+    "sha256": "a1bfec7626dfce694fe3f8a0a3e087a533d83d15c3530786bfcaf7723fea9c11",
+    "bytes": 135980,
+    "header": "PanelID,FigureID,MachineID,ComponentID,PinNumber,AOILabel,OperatorLabel,RepairLabel",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_training.csv.zip"
+  },
+  {
+    "file": "AOI_testing.csv.zip",
+    "sha256": "02352e3a44d2343bf34d9c5ca18e94644e54bbf6606520d4b380b1da863b2b87",
+    "bytes": 59749,
+    "header": "PanelID,FigureID,MachineID,ComponentID,PinNumber,AOILabel,OperatorLabel,RepairLabel",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/AOI_testing.csv.zip"
+  },
+  {
+    "file": "SPI_testing_0.csv.zip",
+    "sha256": "fce397628226f43b21fe4b391196b609dc5723586c9e171ac607be42e206003c",
+    "bytes": 50583884,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_testing_0.csv.zip"
+  },
+  {
+    "file": "SPI_testing_1.csv.zip",
+    "sha256": "7d4f613f6d4923beece4bf20161fc9d3c3fc691acc32e9250413d318515d8956",
+    "bytes": 50671065,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_testing_1.csv.zip"
+  },
+  {
+    "file": "SPI_training_0.csv.zip",
+    "sha256": "317ef4bf7bd0ab4eacdb0c9adcb3f3eefc19c1fa7f63b9729b3233b8b6b8a87a",
+    "bytes": 58554460,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_training_0.csv.zip"
+  },
+  {
+    "file": "SPI_training_1.csv.zip",
+    "sha256": "f91135f23525e686ccb7609569dea3697e0039f5abca886845e9f99f0fd4b9a7",
+    "bytes": 58565531,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_training_1.csv.zip"
+  },
+  {
+    "file": "SPI_training_2.csv.zip",
+    "sha256": "f2e4caabc43c0249095b3d9b21ef39f1431f5352492d6f34f2405b02d63660e8",
+    "bytes": 58618275,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_training_2.csv.zip"
+  },
+  {
+    "file": "SPI_training_3.csv.zip",
+    "sha256": "c5cfd232a73b48021fbcb396d87444e413b7646ad8915b2938617d6e37da7e3b",
+    "bytes": 58657323,
+    "header": "PanelID,FigureID,Date,Time,ComponentID,PinNumber,PadID,PadType,Volume(%),Height(um),Area(%),OffsetX(%),OffsetY(%),SizeX,SizeY,Volume(um3),Area(um2),Shape(um),PosX(mm),PosY(mm),Result",
+    "source": "https://raw.githubusercontent.com/PHME-Datachallenge/Data-Challenge-2022/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec/data/SPI_training_3.csv.zip"
+  }
+]

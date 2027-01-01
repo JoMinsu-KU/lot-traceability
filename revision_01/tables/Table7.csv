@@ -1,0 +1,8 @@
+retained,window,known,true,required,possible,upper_with_undated
+time_to_minute,1,801,225,225,225,226
+time_to_hour,1,801,225,218,252,253
+time_to_day,1,801,225,218,338,339
+both,1,801,225,225,225,226
+first_only,1,801,225,0,465,466
+second_only,1,801,225,0,561,562
+neither,1,801,225,0,801,802
