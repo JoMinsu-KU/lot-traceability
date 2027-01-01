@@ -4,7 +4,7 @@
 
 Minsu Jo and Namhyun Yoo (joint first authors), Beomseok Kim and Jinhong Yang. Correspondence to Jinhong Yang, Inje University, Gimhae-si, Gyeongsangnam-do, Republic of Korea (jinhong@inje.ac.kr).
 
-*The International Journal of Advanced Manufacturing Technology* · [Data and code v1.2.0](https://github.com/JoMinsu-KU/lot-traceability/releases/tag/v1.2.0)
+*The International Journal of Advanced Manufacturing Technology* · [Data and code v1.2.1](https://github.com/JoMinsu-KU/lot-traceability/releases/tag/v1.2.1)
 
 Use Python 3.12 from the archive root. After installing the packages listed in the README, run `python -B revision_03/reproduce.py --full --output ../article`. This command retrieves the original public records, checks their hashes and creates five figures, five article tables and nine supplementary tables. Choose a new output folder. The offline check excludes the board analysis.
 

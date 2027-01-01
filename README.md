@@ -2,7 +2,7 @@
 
 Research data and code · **Minsu Jo, Namhyun Yoo, Beomseok Kim and Jinhong Yang**. Minsu Jo and Namhyun Yoo share first authorship. Correspondence to Jinhong Yang, Inje University, Gimhae-si, Republic of Korea (jinhong@inje.ac.kr).
 
-[Download v1.2.0](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.2.0/lot-traceability-v1.2.0.zip) · [Online Resource 1 (PDF)](revision_03/guide/Online_Resource_1.pdf) · [Supplementary analyses](revision_03/guide/Online_Resource_1.md) · [Source credits](#data-sources-and-reuse)
+[Download v1.2.1](https://github.com/JoMinsu-KU/lot-traceability/releases/download/v1.2.1/lot-traceability-v1.2.1.zip) · [Online Resource 1 (PDF)](revision_03/guide/Online_Resource_1.pdf) · [Supplementary analyses](revision_03/guide/Online_Resource_1.md) · [Source credits](#data-sources-and-reuse)
 
 A supplier opens six cups of 50 sheets to assemble four stator cores of 71 sheets each. Which individual refill observations settle a traceability inquiry? The analysis distinguishes excluding additional destinations (P), establishing every proposed transfer (N) and determining all shipped quantities (Q).
 
@@ -12,10 +12,10 @@ For the simulated run, two records suffice if the alignment is known at selectio
 
 ## Reproduce the article
 
-Use the v1.2.0 release asset or the matching journal supplement (ESM_1.zip). Extract it to a new folder. From the folder containing MANIFEST.sha256, run the following commands with Python 3.12 and assertions enabled.
+Use the v1.2.1 release asset or the matching journal supplement (ESM_1.zip). Extract it to a new folder. Activate a clean Python 3.12 virtual environment. From the folder containing MANIFEST.sha256, run the following commands with assertions enabled.
 
 ~~~sh
-python -m pip install -r revision_01/requirements.txt
+python -m pip install -r requirements-render.txt
 python -B revision_03/reproduce.py --full --output ../article
 ~~~
 
@@ -33,7 +33,15 @@ The first run needs network access, about 321 MiB for eight PHME archives and ad
 
 The full replay recomputes schedule comparisons, transportation bounds, joint timing and capacity results, and all 1,104 policy certificates. Alternate valid LP dual witnesses are checked for feasibility and objective value. The [supplementary script](revision_03/supplement.py) computes the nine table bodies from the analysis files and compares them with the guide. The released anonymized stator events are the starting point for the simulation analysis. The original simulator and controller are outside the release.
 
-Calculations were checked on Windows with Python 3.12.7, Matplotlib 3.9.2, DejaVu Sans and FreeType 2.12.1. Other font builds can change text placement. Use the pinned packages for numerical comparisons.
+### Verify the 19 outputs
+
+Use a fresh virtual environment (`python -m venv .venv`) and activate it before installing the packages. The reference figures use the Windows x64 CPython 3.12.7 wheels, Matplotlib 3.9.2, its embedded FreeType 2.6.1 and DejaVu Sans. An existing Conda build with a different FreeType can place text differently. The numerical stages also work with the direct dependencies in revision_01/requirements.txt.
+
+~~~sh
+python -B revision_03/verify_outputs.py ../article
+~~~
+
+This optional check compares 14 CSV files after normalizing line endings and five PDF files byte for byte with the reference digests in revision_03/article.sha256. Other operating systems or font libraries may produce different PDF bytes even when the data agree.
 
 ## Locate a result
 
@@ -60,7 +68,7 @@ This work was supported in part by the Institute of Information and Communicatio
 The stator files contain reduced counts and anonymized simulation times. The original line design and controller files remain local. Source identifiers used for scoring are withheld from the observer in the reconstruction. We provide retrieval scripts for both physical datasets. The local replay keeps source data outside the extracted archive.
 
 - Heinisch M, Graves N, van der Aalst WMP (2024), [sOCEL 2.0 hinge production, version 1](https://doi.org/10.5281/zenodo.13638681). The original socel2_hinge.zip is supplied unchanged as review/hinge.zip, MD5 fe837d638e0e0788be67f076de1c3b2d. The archive and adapted hinge tables are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Giordano D, Trevisan M (2022), [PHME Data Challenge](https://github.com/PHME-Datachallenge/Data-Challenge-2022/tree/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec), European Conference of the Prognostics and Health Management Society. The source dataset is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The scripts group alerts by retained fields, mask identifiers and count candidate boards. Use the material in accordance with its attribution, noncommercial and share-alike terms. Source files remain with their providers. Archived releases before v1.2.0 used a different distribution model. Use v1.2.0 to reproduce this article.
+- Giordano D, Trevisan M (2022), [PHME Data Challenge](https://github.com/PHME-Datachallenge/Data-Challenge-2022/tree/ff5c954d4fe6ce041ca9f166d39b6d0b9aa8e8ec), European Conference of the Prognostics and Health Management Society. The source dataset is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The scripts group alerts by retained fields, mask identifiers and count candidate boards. Use the material in accordance with its attribution, noncommercial and share-alike terms. Source files remain with their providers. Archived releases before v1.2.1 used a different distribution model. Use v1.2.1 to reproduce this article.
 - Jourdan and colleagues, [CiP acquisition repository](https://github.com/HannesJoern/interq_data_acquisition_public/tree/53cebcb638cb48b93d1f11c45f851a539994e71d). Only derived summaries and retrieval code are supplied. The original CSV and workbook files remain at source. Consult the repository for applicable terms.
 
 These source-specific licenses apply to the identified materials. No additional permission to redistribute the original engineering files or cylinder source records is implied.

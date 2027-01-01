@@ -1,0 +1,23 @@
+# Exact pip environment for the submitted PDF figures on Windows x64, CPython 3.12.
+# Install in a clean venv. The matplotlib wheel bundles FreeType 2.6.1.
+certifi==2026.11.20
+charset-normalizer==3.5.3
+contourpy==1.3.3
+cycler==0.12.1
+et_xmlfile==2.0.0
+fonttools==4.69.1
+idna==3.22
+kiwisolver==1.5.1
+matplotlib==3.9.2
+numpy==1.26.4
+openpyxl==3.1.5
+packaging==26.4
+pandas==2.2.2
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+pytz==2026.6
+requests==2.32.3
+scipy==1.13.1
+tzdata==2026.6
+urllib3==2.8.1
